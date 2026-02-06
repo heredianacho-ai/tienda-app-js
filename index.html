@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simulador — Carrito de Compras</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Simulador: Tienda y Carrito</h1>
+      <p class="lead">Compra y gestiona tus productos.</p>
+    </header>
+
+    <main class="container">
+      <section class="panel" id="productPanel">
+        <h2>Productos disponibles</h2>
+        <div id="productsList" class="grid"></div>
+      </section>
+
+      <aside class="panel" id="cartPanel">
+        <h2>Carrito</h2>
+        <div id="cartList"></div>
+        <div class="cart-summary">
+          <span id="cartTotal">Total: $0</span>
+        </div>
+        <div class="cart-actions">
+          <button id="clearCartBtn" class="btn secondary">Vaciar carrito</button>
+          <button id="checkoutBtn" class="btn primary">Confirmar compra</button>
+        </div>
+      </aside>
+
+      <section class="panel" id="adminPanel">
+        <h2>Agregar producto</h2>
+        <form id="addProductForm" class="form">
+          <label>Nombre<input type="text" name="name" required></label>
+          <label>Precio<input type="number" name="price" min="0" step="0.01" required></label>
+          <label>Categoría<input type="text" name="category"></label>
+          
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Agregar producto</button>
+            <button type="button" id="clearStorageBtn" class="btn secondary">Borrar datos guardados</button>
+          </div>
+        </form>
+        <div id="message" class="message" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Simulador de Carrito de Compras</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

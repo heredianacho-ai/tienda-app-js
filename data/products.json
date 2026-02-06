@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Camiseta", "price": 25, "category": "Ropa" },
+  { "id": 2, "name": "Pantalón", "price": 40, "category": "Ropa" },
+  { "id": 3, "name": "Gorra", "price": 15, "category": "Accesorios" },
+  { "id": 4, "name": "Mochila", "price": 60, "category": "Accesorios" }
+]
