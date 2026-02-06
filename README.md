@@ -11,4 +11,4 @@ Archivos principales
 - data/products.json — datos iniciales de productos
 
 Autor
-- Ignacio Heredia
+- Ignacio Heredia# tienda-app-js
