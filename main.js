@@ -5,6 +5,7 @@ let products = [];
 let cart = [];
 
 const selectors = {};
+const CURRENCY_FORMATTER = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS' });
 
 // guarda products en localstorage bajo la clave definida
 function saveProductsToStorage() {
@@ -26,7 +27,8 @@ function loadFromStorage() {
 
 // formatea numero a cadena monetaria simple
 function formatCurrency(v){
-	return '$' + Number(v).toFixed(2);
+	const n = Number(v) || 0;
+	return CURRENCY_FORMATTER.format(n);
 }
 
 // renderiza lista de productos en productsList
